@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","31102","Успешная регистрация нового пользователя","tests","2026-08-13","passed","2026-08-13","TestRegistration","test_registration","",""
+"","1957","Успешное создание нового рецепта","tests","2026-08-13","passed","2026-08-13","TestCreateRecipe","test_create_recipe","",""
+"","644","Успешная авторизация пользователя","tests","2026-08-13","passed","2026-08-13","TestLogin","test_login","",""
